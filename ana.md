@@ -1,0 +1,5 @@
+﻿- Nama lengkap: Alfiana Nur Hidayatun
+- NIM: 123260235
+- Kelas: F
+- Nama Kelompok: Valdivia-2026
+- Hobi: Melukis dan Menulis
